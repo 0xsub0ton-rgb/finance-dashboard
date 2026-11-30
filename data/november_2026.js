@@ -2145,6 +2145,179 @@ MONTHS_DATA["2026-11"] = {
                 }
             ],
             "total": 298900
+        },
+        {
+            "date": "2026-11-29",
+            "items": [
+                {
+                    "category": "fruits",
+                    "icon": "🍎",
+                    "name": "Фрукты",
+                    "amount": 24500,
+                    "comment": ""
+                },
+                {
+                    "category": "food_out",
+                    "icon": "🍜",
+                    "name": "Еда вне дома",
+                    "amount": 36000,
+                    "comment": "на вынос"
+                },
+                {
+                    "category": "coffee",
+                    "icon": "☕",
+                    "name": "Кофейня",
+                    "amount": 34000,
+                    "comment": ""
+                },
+                {
+                    "category": "laundry",
+                    "icon": "🧺",
+                    "name": "Стирка",
+                    "amount": 18000,
+                    "comment": ""
+                },
+                {
+                    "category": "food",
+                    "icon": "🍽️",
+                    "name": "Еда",
+                    "amount": 70200,
+                    "comment": ""
+                },
+                {
+                    "category": "milk",
+                    "icon": "🥛",
+                    "name": "Молоко",
+                    "amount": 35000,
+                    "comment": ""
+                },
+                {
+                    "category": "energy",
+                    "icon": "🥤",
+                    "name": "Напиток",
+                    "amount": 21500,
+                    "comment": ""
+                },
+                {
+                    "category": "energy",
+                    "icon": "🥤",
+                    "name": "Напиток",
+                    "amount": 15500,
+                    "comment": ""
+                },
+                {
+                    "category": "food_out",
+                    "icon": "🍜",
+                    "name": "Еда вне дома",
+                    "amount": 35000,
+                    "comment": ""
+                },
+                {
+                    "category": "habits",
+                    "icon": "🍺",
+                    "name": "Алко",
+                    "amount": 54000,
+                    "comment": ""
+                },
+                {
+                    "category": "habits",
+                    "icon": "🚬",
+                    "name": "Сиги",
+                    "amount": 18000,
+                    "comment": ""
+                },
+                {
+                    "category": "habits",
+                    "icon": "🍺",
+                    "name": "Алко",
+                    "amount": 30000,
+                    "comment": ""
+                },
+                {
+                    "category": "habits",
+                    "icon": "🚬",
+                    "name": "Сиги",
+                    "amount": 18000,
+                    "comment": ""
+                }
+            ],
+            "total": 409700
+        },
+        {
+            "date": "2026-11-30",
+            "items": [
+                {
+                    "category": "coffee",
+                    "icon": "☕",
+                    "name": "Кофейня",
+                    "amount": 17000,
+                    "comment": ""
+                },
+                {
+                    "category": "water",
+                    "icon": "💧",
+                    "name": "Вода",
+                    "amount": 30000,
+                    "comment": ""
+                },
+                {
+                    "category": "energy",
+                    "icon": "🥤",
+                    "name": "Напиток",
+                    "amount": 9800,
+                    "comment": ""
+                },
+                {
+                    "category": "food_out",
+                    "icon": "🍜",
+                    "name": "Еда вне дома",
+                    "amount": 36000,
+                    "comment": ""
+                },
+                {
+                    "category": "transport",
+                    "icon": "🚕",
+                    "name": "Такси",
+                    "amount": 20000,
+                    "comment": ""
+                },
+                {
+                    "category": "health",
+                    "icon": "❤️",
+                    "name": "Лекарства",
+                    "amount": 300000,
+                    "comment": ""
+                },
+                {
+                    "category": "habits",
+                    "icon": "🚬",
+                    "name": "Сиги",
+                    "amount": 18000,
+                    "comment": ""
+                },
+                {
+                    "category": "food_out",
+                    "icon": "🍜",
+                    "name": "Еда вне дома",
+                    "amount": 35000,
+                    "comment": ""
+                },
+                {
+                    "category": "food",
+                    "icon": "🍽️",
+                    "name": "Еда",
+                    "amount": 17400,
+                    "comment": ""
+                },
+                {
+                    "category": "energy",
+                    "icon": "🥤",
+                    "name": "Напиток",
+                    "amount": 15500,
+                    "comment": ""
+                }
+            ],
+            "total": 498700
         }
     ],
     "categories": {
@@ -2330,5 +2503,5 @@ MONTHS_DATA["2026-11"] = {
         "additional_vnd": 0,
         "comment": "$1011.81 + $52.52"
     },
-    "lastUpdated": "2026-11-28"
+    "lastUpdated": "2026-11-30"
 };
