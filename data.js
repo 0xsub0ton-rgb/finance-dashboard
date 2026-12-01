@@ -11,7 +11,8 @@ const MONTHS_REGISTRY = [
     { id: "2026-08", label: "Август 2026", file: "data/august_2026.js" },
     { id: "2026-09", label: "Сентябрь 2026", file: "data/september_2026.js" },
     { id: "2026-10", label: "Октябрь 2026", file: "data/october_2026.js" },
-    { id: "2026-11", label: "Ноябрь 2026", file: "data/november_2026.js" }
+    { id: "2026-11", label: "Ноябрь 2026", file: "data/november_2026.js" },
+    { id: "2026-12", label: "Декабрь 2026", file: "data/december_2026.js" }
 ];
 
 // MONTHS_DATA is populated by individual month files (e.g. data/february_2026.js)
