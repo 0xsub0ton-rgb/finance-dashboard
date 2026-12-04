@@ -120,6 +120,61 @@ MONTHS_DATA["2026-12"] = {
                 }
             ],
             "total": 236900
+        },
+        {
+            "date": "2026-12-03",
+            "items": [
+                {
+                    "category": "food_out",
+                    "icon": "🍜",
+                    "name": "Еда вне дома",
+                    "amount": 36000,
+                    "comment": ""
+                },
+                {
+                    "category": "coffee",
+                    "icon": "☕",
+                    "name": "Кофе",
+                    "amount": 17000,
+                    "comment": ""
+                },
+                {
+                    "category": "energydrink",
+                    "icon": "⚡",
+                    "name": "Энергетик",
+                    "amount": 27800,
+                    "comment": ""
+                },
+                {
+                    "category": "energy",
+                    "icon": "🥤",
+                    "name": "Напиток",
+                    "amount": 21500,
+                    "comment": ""
+                },
+                {
+                    "category": "food_out",
+                    "icon": "🍜",
+                    "name": "Еда вне дома",
+                    "amount": 60000,
+                    "comment": ""
+                },
+                {
+                    "category": "habits",
+                    "icon": "🍺",
+                    "name": "Алко",
+                    "amount": 48000,
+                    "comment": ""
+                },
+                {
+                    "category": "habits",
+                    "icon": "🚬",
+                    "name": "Сиги",
+                    "amount": 18000,
+                    "comment": ""
+                }
+            ],
+            "total": 228300
         }
     ],
     "categories": {
@@ -304,5 +359,5 @@ MONTHS_DATA["2026-12"] = {
         "currency": "USD",
         "additional_vnd": 0
     },
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
 };
