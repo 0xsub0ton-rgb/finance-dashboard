@@ -175,6 +175,68 @@ MONTHS_DATA["2026-12"] = {
                 }
             ],
             "total": 228300
+        },
+        {
+            "date": "2026-12-04",
+            "items": [
+                {
+                    "category": "food_out",
+                    "icon": "🍜",
+                    "name": "Еда вне дома",
+                    "amount": 36000,
+                    "comment": ""
+                },
+                {
+                    "category": "coffee",
+                    "icon": "☕",
+                    "name": "Кофейня",
+                    "amount": 17000,
+                    "comment": ""
+                },
+                {
+                    "category": "laundry",
+                    "icon": "🧺",
+                    "name": "Стирка",
+                    "amount": 18000,
+                    "comment": ""
+                },
+                {
+                    "category": "energydrink",
+                    "icon": "⚡",
+                    "name": "Энергетик",
+                    "amount": 30000,
+                    "comment": ""
+                },
+                {
+                    "category": "gifts",
+                    "icon": "💝",
+                    "name": "Подарок",
+                    "amount": 547800,
+                    "comment": ""
+                },
+                {
+                    "category": "food_out",
+                    "icon": "🍜",
+                    "name": "Еда вне дома",
+                    "amount": 35000,
+                    "comment": ""
+                },
+                {
+                    "category": "habits",
+                    "icon": "🍺",
+                    "name": "Алко",
+                    "amount": 48000,
+                    "comment": ""
+                },
+                {
+                    "category": "habits",
+                    "icon": "🍺",
+                    "name": "Алко",
+                    "amount": 30000,
+                    "comment": ""
+                }
+            ],
+            "total": 761800
         }
     ],
     "categories": {
@@ -359,5 +421,5 @@ MONTHS_DATA["2026-12"] = {
         "currency": "USD",
         "additional_vnd": 0
     },
-    "lastUpdated": "2026-12-03"
+    "lastUpdated": "2026-12-04"
 };
