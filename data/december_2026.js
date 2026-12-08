@@ -423,6 +423,75 @@ MONTHS_DATA["2026-12"] = {
                 }
             ],
             "total": 139000
+        },
+        {
+            "date": "2026-12-08",
+            "items": [
+                {
+                    "category": "habits",
+                    "icon": "🚬",
+                    "name": "Сиги",
+                    "amount": 18000,
+                    "comment": ""
+                },
+                {
+                    "category": "energydrink",
+                    "icon": "⚡",
+                    "name": "Энергетик",
+                    "amount": 10000,
+                    "comment": ""
+                },
+                {
+                    "category": "coffee",
+                    "icon": "☕",
+                    "name": "Кофе",
+                    "amount": 17000,
+                    "comment": ""
+                },
+                {
+                    "category": "laundry",
+                    "icon": "🧺",
+                    "name": "Стирка",
+                    "amount": 12000,
+                    "comment": ""
+                },
+                {
+                    "category": "food_out",
+                    "icon": "🍜",
+                    "name": "Еда вне дома",
+                    "amount": 60000,
+                    "comment": ""
+                },
+                {
+                    "category": "food",
+                    "icon": "🍽️",
+                    "name": "Еда",
+                    "amount": 27800,
+                    "comment": ""
+                },
+                {
+                    "category": "energy",
+                    "icon": "🥤",
+                    "name": "Напиток",
+                    "amount": 15500,
+                    "comment": ""
+                },
+                {
+                    "category": "energydrink",
+                    "icon": "⚡",
+                    "name": "Энергетик",
+                    "amount": 16000,
+                    "comment": ""
+                },
+                {
+                    "category": "supplements",
+                    "icon": "💊",
+                    "name": "БАД",
+                    "amount": 300000,
+                    "comment": ""
+                }
+            ],
+            "total": 476300
         }
     ],
     "categories": {
@@ -600,6 +669,11 @@ MONTHS_DATA["2026-12"] = {
             "icon": "💸",
             "name": "Долги",
             "color": "#78909C"
+        },
+        "supplements": {
+            "icon": "💊",
+            "name": "БАД",
+            "color": "#26A69A"
         }
     },
     "income": {
@@ -607,5 +681,5 @@ MONTHS_DATA["2026-12"] = {
         "currency": "USD",
         "additional_vnd": 0
     },
-    "lastUpdated": "2026-12-07"
+    "lastUpdated": "2026-12-08"
 };
