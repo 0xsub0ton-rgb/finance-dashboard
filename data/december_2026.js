@@ -492,6 +492,77 @@ MONTHS_DATA["2026-12"] = {
                 }
             ],
             "total": 476300
+        },
+        {
+            "date": "2026-12-09",
+            "items": [
+                {
+                    "category": "energydrink",
+                    "icon": "⚡",
+                    "name": "Энергетик",
+                    "amount": 10000,
+                    "comment": ""
+                },
+                {
+                    "category": "habits",
+                    "icon": "🚬",
+                    "name": "Сиги",
+                    "amount": 17000,
+                    "comment": ""
+                },
+                {
+                    "category": "coffee",
+                    "icon": "☕",
+                    "name": "Кофе",
+                    "amount": 34000,
+                    "comment": ""
+                },
+                {
+                    "category": "food_out",
+                    "icon": "🍜",
+                    "name": "Еда вне дома",
+                    "amount": 65000,
+                    "comment": ""
+                },
+                {
+                    "category": "energy",
+                    "icon": "🥤",
+                    "name": "Напиток",
+                    "amount": 15500,
+                    "comment": ""
+                },
+                {
+                    "category": "energy",
+                    "icon": "🥤",
+                    "name": "Напиток",
+                    "amount": 15700,
+                    "comment": ""
+                },
+                {
+                    "category": "food",
+                    "icon": "🍽️",
+                    "name": "Еда",
+                    "amount": 15900,
+                    "comment": ""
+                },
+                {
+                    "category": "rent",
+                    "icon": "🏠",
+                    "name": "Аренда квартиры",
+                    "amount": 8000000,
+                    "comment": "Аренда",
+                    "oneTime": true
+                },
+                {
+                    "category": "rent",
+                    "icon": "🏠",
+                    "name": "Коммуналка",
+                    "amount": 950000,
+                    "comment": "Коммуналка",
+                    "oneTime": true
+                }
+            ],
+            "total": 9123100
         }
     ],
     "categories": {
@@ -681,5 +752,5 @@ MONTHS_DATA["2026-12"] = {
         "currency": "USD",
         "additional_vnd": 0
     },
-    "lastUpdated": "2026-12-08"
+    "lastUpdated": "2026-12-09"
 };
